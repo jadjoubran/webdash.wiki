@@ -109,6 +109,19 @@ In order to test your plugin inside webdash, follow these steps:
 3. Inside the webdash project (not the plugin), run `npm link webdash-my-plugin` which will now create a symlink to your plugin. Any change that you make in your plugin will be directly reflected in your webdash folder.
 4. Notify webdash about your plugin by manually editing your `package.json` and adding `"webdash-my-plugin": "*"` to the devDependencies.
 
+## Design guidelines
+
+If you plan on submitting your plugin to be verified & listed on webdash.xyz, please make sure to follow the below design guidelines:
+
+- Only use colors defined on the `:root` element of the webdash application. You can see them here: https://github.com/jadjoubran/webdash/blob/master/index.html
+- You can access these colors from JavaScript, for example:
+
+```javascript
+this.accent = getComputedStyle(this).getPropertyValue('--accent');
+```
+
+[Code to go answer: How to get CSS custom property in JavaScript](https://codetogo.io/how-to-get-css-custom-property-in-javascript/)
+
 ## Release
 
 `npm version patch` or `npm version minor` or `npm version major`
