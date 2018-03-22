@@ -1,6 +1,6 @@
 Here are the verified ✅ webdash plugins:
 
-# Package JSON ✅
+## Package JSON ✅
 
 [Repo & Documentation](https://github.com/jadjoubran/webdash-package-json)
 
@@ -10,7 +10,7 @@ Here are the verified ✅ webdash plugins:
 ***
 
 
-# NPM Scripts ✅
+## NPM Scripts ✅
 
 [Repo & Documentation](https://github.com/jadjoubran/webdash-npm-scripts)
 
@@ -30,7 +30,7 @@ Here are the verified ✅ webdash plugins:
 ***
 
 
-# Performance Budget ✅
+## Performance Budget ✅
 
 [Repo & Documentation](https://github.com/jadjoubran/webdash-performance-budget)
 
