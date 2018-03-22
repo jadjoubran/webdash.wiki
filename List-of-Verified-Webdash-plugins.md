@@ -35,3 +35,8 @@ Here are the verified ✅ webdash plugins:
 [Repo & Documentation](https://github.com/jadjoubran/webdash-performance-budget)
 
 ![Webdash NPM Scripts](https://i.imgur.com/NUsITil.png)
+
+
+***
+
+Anyone can build a webdash plugin. Learn more about [verified plugins](https://github.com/jadjoubran/webdash/wiki/Become-a-verified-plugin)
