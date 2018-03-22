@@ -52,4 +52,4 @@ npm install --save-dev webdash-performance-budget
 ***
 
 Anyone can build a webdash plugin.
-Learn more about [verified plugins](https://github.com/jadjoubran/webdash/wiki/Become-a-verified-plugin)
+Learn more about [verified plugins](https://github.com/jadjoubran/webdash/wiki/Apply-for-a-verified-plugin)
