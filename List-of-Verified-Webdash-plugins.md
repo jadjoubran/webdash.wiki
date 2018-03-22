@@ -6,6 +6,10 @@ Here are the verified ✅ webdash plugins:
 
 ![Webdash package JSON](https://i.imgur.com/dC1Uwmh.png)
 
+```
+npm install --save-dev webdash-package-json
+```
+
 
 ***
 
@@ -17,6 +21,10 @@ Here are the verified ✅ webdash plugins:
 ![Webdash NPM Scripts](https://i.imgur.com/JOK82X4.png)
 
 
+```
+npm install --save-dev webdash-npm-scripts
+```
+
 ***
 
 
@@ -26,6 +34,9 @@ Here are the verified ✅ webdash plugins:
 
 ![Webdash PWA Manifest](https://i.imgur.com/mT9ACuh.png)
 
+```
+npm install --save-dev webdash-pwa-manifest
+```
 
 ***
 
@@ -36,6 +47,9 @@ Here are the verified ✅ webdash plugins:
 
 ![Webdash NPM Scripts](https://i.imgur.com/NUsITil.png)
 
+```
+npm install --save-dev webdash-performance-budget
+```
 
 ***
 
