@@ -1,1 +1,9 @@
-Welcome to the webdash wiki!
+Welcome to the webdash documentation.
+
+- [Learn more about webdash](https://github.com/jadjoubran/webdash/wiki/About-webdash)
+
+- [Create a plugin](https://github.com/jadjoubran/webdash/wiki/Create-a-plugin)
+
+- [List of verified plugins](https://github.com/jadjoubran/webdash/wiki/List-of-Verified-Webdash-plugins)
+
+- [Become a verified plugin](https://github.com/jadjoubran/webdash/wiki/Become-a-verified-plugin)
