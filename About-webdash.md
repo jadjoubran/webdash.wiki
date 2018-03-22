@@ -27,3 +27,22 @@ Every webdash plugin can also have its own express API that requires you to simp
 At the time being, we still rely on Bower as it's the only way to get Polymer 2 work.  
 
 However, Polymer 3 is right around the corner, and we will updating webdash to Polymer 3.0 as soon as it becomes possible. This will replace HTML Imports & Bower with ES imports & npm/yarn.
+
+## Webdash.json
+
+Webdash stores its configuration in `webdash.json` which is automatically generated upon install.
+The installer will try to guess the correct paths based on your project, however you may need to manually update them sometimes. If you think webdash should've correctly guessed a certain configuration option, then please open a new issue.
+Here's an example `webdash.json`:
+
+```json
+{
+    "src": "./src/",
+    "dist": "./dist/",
+    "jsBudgetLimit": 200,
+    "jsBudgetPath": "./dist/js/*.js",
+    "manifestPath": "./dist/assets/favicons/manifest.json",
+    "readableAssets": {
+        "./src/assets/": "/assets/"
+    }
+}
+```
