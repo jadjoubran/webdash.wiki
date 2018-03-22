@@ -23,3 +23,6 @@ Moreover, every webdash plugin's front-end is a Web Component written in Polymer
 Webdash's back-end consists of an express API.
 Every webdash plugin can also have its own express API that requires you to simply define your own endpoints.
 
+## Why do I need bower as a package author?
+At the time being, we still rely on Bower as it's the only way to get Polymer 2 work.
+However, Polymer 3 is right around the corner, and we will updating webdash to Polymer 3.0 as soon as it becomes possible. This will replace HTML Imports & Bower with ES imports & npm/yarn.
