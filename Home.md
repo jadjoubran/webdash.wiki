@@ -7,3 +7,8 @@ Welcome to the webdash documentation.
 - [List of verified plugins](https://github.com/jadjoubran/webdash/wiki/List-of-Verified-Webdash-plugins)
 
 - [Become a verified plugin](https://github.com/jadjoubran/webdash/wiki/Become-a-verified-plugin)
+
+
+### Enjoying Webdash?
+
+Say Hi! [@JoubranJad](https://twitter.com/JoubranJad)
