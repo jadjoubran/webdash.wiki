@@ -128,5 +128,5 @@ this.accent = getComputedStyle(this).getPropertyValue('--accent');
 and then `npm publish`.
 
 ## Done!
-- [Submit your plugin](https://github.com/jadjoubran/webdash/wiki/Become-a-verified-plugin) to be listed on the official plugins list.
+- [Submit your plugin](https://github.com/jadjoubran/webdash/wiki/Apply-for-a-verified-plugin) to be listed on the official plugins list.
 - Create a new issue if you need help!
