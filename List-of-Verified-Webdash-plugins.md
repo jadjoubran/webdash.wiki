@@ -1,5 +1,3 @@
-Here are the verified ✅ webdash plugins:
-
 ## Package JSON ✅
 
 [Repo & Documentation](https://github.com/jadjoubran/webdash-package-json)
@@ -53,4 +51,5 @@ npm install --save-dev webdash-performance-budget
 
 ***
 
-Anyone can build a webdash plugin. Learn more about [verified plugins](https://github.com/jadjoubran/webdash/wiki/Become-a-verified-plugin)
+Anyone can build a webdash plugin.
+Learn more about [verified plugins](https://github.com/jadjoubran/webdash/wiki/Become-a-verified-plugin)
