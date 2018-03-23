@@ -1,53 +1,78 @@
 ## Package JSON ✅
 
-[Repo & Documentation](https://github.com/jadjoubran/webdash-package-json)
+Stay on top of your installed packages and visualize your node dependencies.
 
-![Webdash package JSON](https://i.imgur.com/dC1Uwmh.png)
+* View installed packages
+* View exact version installed
+* Get informed on outdated packages
+* Update packages in one-click
 
 ```
 npm install --save-dev webdash-package-json
 ```
 
+![Webdash package JSON](https://i.imgur.com/dC1Uwmh.png)
+
+[Repo & Documentation](https://github.com/jadjoubran/webdash-package-json)
 
 ***
 
 
 ## NPM Scripts ✅
 
-[Repo & Documentation](https://github.com/jadjoubran/webdash-npm-scripts)
+Run your frequently used npm scripts straight from the dashboard using one-click buttons.
 
-![Webdash NPM Scripts](https://i.imgur.com/JOK82X4.png)
-
+* Quick-access your top 3 scripts
+* Access secondary scripts from dropdown
+* Cancel long running tasks
+* View command output
 
 ```
 npm install --save-dev webdash-npm-scripts
 ```
+
+![Webdash NPM Scripts](https://i.imgur.com/JOK82X4.png)
+
+[Repo & Documentation](https://github.com/jadjoubran/webdash-npm-scripts)
+
 
 ***
 
 
 ## PWA Manifest ✅
 
-[Repo & Documentation](https://github.com/jadjoubran/webdash-pwa-manifest)
+Speed up your Progressive Web App workflow by previewing your Web App Manifest.
 
-![Webdash PWA Manifest](https://i.imgur.com/mT9ACuh.png)
+* Icon on homescreen
+* Splash screen
+* Status bar theme color
 
 ```
 npm install --save-dev webdash-pwa-manifest
 ```
+
+![Webdash PWA Manifest](https://i.imgur.com/mT9ACuh.png)
+
+[Repo & Documentation](https://github.com/jadjoubran/webdash-pwa-manifest)
 
 ***
 
 
 ## Performance Budget ✅
 
-[Repo & Documentation](https://github.com/jadjoubran/webdash-performance-budget)
+Monitor the total size of your production JavaScript files to maintain fast performance.
 
-![Webdash NPM Scripts](https://i.imgur.com/NUsITil.png)
+* Keep track of your performance budget
+* Customize your budget
+* Get warned when you exceed the limit
 
 ```
 npm install --save-dev webdash-performance-budget
 ```
+
+![Webdash NPM Scripts](https://i.imgur.com/NUsITil.png)
+
+[Repo & Documentation](https://github.com/jadjoubran/webdash-performance-budget)
 
 ***
 
