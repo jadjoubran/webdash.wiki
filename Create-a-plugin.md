@@ -13,6 +13,13 @@ polymer init polymer-2-element
 # Enter a description
 ```
 
+Create a `.gitignore` file and add the below in it:
+
+```
+node_modules/
+bower_components/
+```
+
 ## Front-end
 
 * Open the newly generated project in your favorite editor
