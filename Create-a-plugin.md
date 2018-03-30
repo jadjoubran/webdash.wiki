@@ -5,51 +5,32 @@ The name of your package should start with `webdash-`. For example, `webdash-npm
 For this tutorial, I'm going to assume the plugin is called my-plugin, so we'll need to create a folder called `webdash-my-plugin`
 
 ```bash
-npm install -g polymer-cli bower
+npm install -g yo generator-webdash-plugin polymer-cli bower
 mkdir webdash-my-plugin
 cd $_
-polymer init polymer-2-element
+yo webdash-plugin
 # Use the automatically generated package name
-# Enter a description
-```
-
-Create a `.gitignore` file and add the below in it:
-
-```
-node_modules/
-bower_components/
 ```
 
 ## Front-end
 
-* Open the newly generated project in your favorite editor
-* Open `webdash-my-plugin.html` and replace the existing import with the one below:
+Open the newly generated project in your favorite editor
 
-```html
-<!-- replace this -->
-<link rel="import" href="../polymer/polymer-element.html">
-<!-- with this one -->
-<link rel="import" href="/bower_components/polymer/polymer-element.html">
-```
+You can write your front-end logic in `webdash-my-plugin.html` as a Polymer 2 Web Component!
 
-Write your front-end logic as a Polymer 2 Web Component!
 You can take inspiration from [webdash-npm-script's front-end](https://github.com/jadjoubran/webdash-npm-scripts/blob/master/webdash-npm-scripts.html)
 
 If you decided to use ready made Web Components from [webcomponents.org](https://webcomponents.org), make sure to always start your path with `/bower_components/..`. For example: `<link rel="import" href="/bower_components/paper-button/paper-button.html">`
 
 ## Back-end
-* Create an empty `api.js` at the root folder and paste the below inside of it:
+* `api.js` at the root folder has a boilerplate that lets you extend the main webdash api by adding your own routes.
 
 ```javascript
 module.exports = {
   routes: {
     get: {
       'your-endpoint-name-here': (req, res) => {
-        const appRoot = req.app.locals.appRoot;//get app root pointing to the end-user's app
-        const config = req.app.locals.config;//get webdash config
-
-        const result = 40 + 2;
-        return res.send({ result: 42 });
+          //...
       }
     }
   }
@@ -64,12 +45,11 @@ Checkout [webdash-pwa-manifest](https://github.com/jadjoubran/webdash-pwa-manife
 
 ## Using the Back-end
 
-Connecting the front-end to the back-end is easy. You simply have to create a new instance of `Backend` and pass to it the name of your component (or simply access the `static get is()` as shown below).
-
+Connecting the front-end to the back-end is easy. They're already connected through new instance of `Backend` as shown below
 ```javascript
 ready() {
   super.ready();
-  this.backend = new Backend(WebdashMyPlugin.is);//replace WebdashMyPlugin with your Web Component class.
+  this.backend = new Backend(WebdashMyPlugin.is);
 }
 ```
 
@@ -87,27 +67,10 @@ You also have access to `.post`, `.put` & `.delete` which work similarly. Checko
 
 ## Package setup
 
-Webdash plugins are node modules published to npm. Create your `package.json` by running
+Webdash plugins are node modules published to npm. Update your `package.json` as needed
 
-```bash
-npm init
-```
 It is important to use the same package name that we've used along the way (e.g.: `webdash-my-package`).
 
-As a temporary workaround (until Polymer 3 is released), you need to set the `"files"` options in your `package.json` to:
-
-```
-"files": [
-    "bower_components/",
-    "*.js",
-    "*.html",
-    "*.md",
-    "*.json"
-],
-```
-
-Checkout [webdash-package-json](https://github.com/jadjoubran/webdash-package-json/blob/master/package.json#L12) for inspiration.
-This allows end users to run webdash & its plugins without the need to install `bower` on their machine.
 
 ## Test
 In order to test your plugin inside webdash, follow these steps:
