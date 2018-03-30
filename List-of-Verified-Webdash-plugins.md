@@ -1,3 +1,20 @@
+## Readme Preview ✅
+
+Preview your README.md file straight from the dashboard for a seamless experience.
+
+* Converts README.md to HTML preview
+* Supports Github flavored markdown
+
+```
+npm install --save-dev webdash-readme-preview
+```
+
+![Webdash readme preview](https://i.imgur.com/XFr31xS.png)
+
+[Repo & Documentation](https://github.com/jadjoubran/webdash-readme-preview)
+
+***
+
 ## Package JSON ✅
 
 Stay on top of your installed packages and visualize your node dependencies.
