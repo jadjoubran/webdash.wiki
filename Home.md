@@ -8,6 +8,8 @@ Welcome to the webdash documentation.
 
 - [Apply for a verified plugin](https://github.com/jadjoubran/webdash/wiki/Apply-for-a-verified-plugin)
 
+- [Webdash CLI](https://github.com/jadjoubran/webdash/wiki/Webdash-CLI) 
+
 
 ### Enjoying Webdash?
 
