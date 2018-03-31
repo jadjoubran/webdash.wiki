@@ -85,6 +85,7 @@ If you plan on submitting your plugin to be verified & listed on webdash.xyz, pl
 
 - Only use colors defined on the `:root` element of the webdash application. You can see them here: https://github.com/jadjoubran/webdash/blob/master/index.html
 - You can access these colors from JavaScript, for example:
+- Please use the `<empty-state-webdash>` plugin that's already included if you'd like to show an empty state for the plugin. It helps you maintain a consistent design with other webdash plugins.
 
 ```javascript
 this.accent = getComputedStyle(this).getPropertyValue('--accent');
