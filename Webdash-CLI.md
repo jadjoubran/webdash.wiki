@@ -5,6 +5,7 @@ The webdash CLI is mainly responsible for serving the webdash dashboard & its AP
 
 `serve` is the default command for the CLI. Which means running `npx webdash serve` or simply `npx webdash` are equivalent.
 
+
 ## Customize port
 Webdash is served on port 3456 by default. You can customize the port by passing the `--port` option.
 
@@ -19,6 +20,11 @@ You can bind to a different hostname than localhost. For example, you can bind t
 ```bash
 npx webdash --bind 0.0.0.0
 ```
+
+## Config
+
+`webdash config` will generate a `webdash.json` configuration file where it's running. This is useful when you're running a global instance of `webdash` and you need to have a local configuration file per project.
+
 
 ## Webdash version
 If you'd like to check which version of `webdash` you're running, you can simply run:
