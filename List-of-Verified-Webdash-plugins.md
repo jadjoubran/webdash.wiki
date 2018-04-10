@@ -1,3 +1,21 @@
+## Workbox ✅
+
+Generate your workbox configuration by answering questions from the wizard
+
+* One-click install if workbox-cli is not installed
+* Wizard asks you questions with smart defaults
+* Shows stats about your existing service worker
+
+```
+npm install --save-dev webdash-workbox
+```
+
+![Webdash workbox](https://i.imgur.com/2UJWvPb.png)
+
+[Repo & Documentation](https://github.com/jadjoubran/webdash-workbox)
+
+***
+
 ## Readme Preview ✅
 
 Preview your README.md file straight from the dashboard for a seamless experience.
