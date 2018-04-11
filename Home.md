@@ -10,6 +10,8 @@ Welcome to the webdash documentation.
 
 - [Webdash CLI](https://github.com/jadjoubran/webdash/wiki/Webdash-CLI) 
 
+- [Tips & Tricks](https://github.com/jadjoubran/webdash/wiki/Tips-&-tricks) 
+
 
 ### Enjoying Webdash?
 
