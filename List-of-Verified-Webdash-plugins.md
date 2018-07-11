@@ -1,3 +1,21 @@
+## Hue ✅
+
+Control your Philips hue lights straight from your dashboard
+
+* Switch lights on/off
+* Set lights' brightness
+* Enable custom presets with different settings
+
+```
+npm install --save-dev webdash-hue
+```
+
+![Webdash hue](https://webdash.xyz/assets/plugins/webdash-hue.png)
+
+[Repo & Documentation](https://github.com/jadjoubran/webdash-hue)
+
+***
+
 ## Workbox ✅
 
 Generate your workbox configuration by answering questions from the wizard
