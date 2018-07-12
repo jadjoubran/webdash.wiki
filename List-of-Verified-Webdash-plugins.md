@@ -1,3 +1,21 @@
+## Embed ✅
+
+Embed your favorite plugins or services
+
+* Embed your favorite plugins
+* Setup in seconds
+
+```
+npm install --save-dev webdash-embed
+```
+
+![Webdash embed](https://webdash.xyz/assets/plugins/webdash-embed.png)
+
+[Repo & Documentation](https://github.com/jadjoubran/webdash-embed)
+
+***
+
+
 ## Hue ✅
 
 Control your Philips hue lights straight from your dashboard
