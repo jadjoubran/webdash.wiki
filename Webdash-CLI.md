@@ -18,7 +18,7 @@ npx webdash --port 80
 You can bind to a different hostname than localhost. For example, you can bind to `0.0.0.0` if you'd like to access webdash from a different computer on the network.
 
 ```bash
-npx webdash --bind 0.0.0.0
+npx webdash --host 0.0.0.0
 ```
 
 ## Config
